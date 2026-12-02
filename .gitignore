@@ -1,0 +1,9 @@
+/target
+/.venv
+__pycache__/
+*.pyc
+# Never commit real diaries or plaintext exports
+/diary/
+/export/
+# Local sandbox for manual testing (fictional data, see examples/sandbox.rs)
+/sandbox/
